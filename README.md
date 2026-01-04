@@ -1,4 +1,4 @@
-# Rocket Genie Local Search Demand Analytics
+# Local Search Demand Analytics
 
 ## 🔥 Problem Statement
 Rocket Genie is a local search engine connecting users to businesses.
